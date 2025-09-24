@@ -1,0 +1,6 @@
+en:
+  faker:
+    manga_heroes:
+      name:
+        - "Goku"
+        - "Naruto"

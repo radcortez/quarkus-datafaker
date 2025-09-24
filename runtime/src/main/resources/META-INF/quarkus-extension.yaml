@@ -1,0 +1,8 @@
+name: Datafaker
+#description: Do something useful.
+metadata:
+  keywords:
+    - datafaker
+  categories:
+    - "test"
+  status: "preview"
