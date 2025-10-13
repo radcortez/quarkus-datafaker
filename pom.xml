@@ -31,7 +31,7 @@
         <compiler-plugin.version>3.14.0</compiler-plugin.version>
 
         <quarkus.version>3.26.4</quarkus.version>
-        <datafaker.version>2.5.1-SNAPSHOT</datafaker.version>
+        <datafaker.version>2.5.2</datafaker.version>
     </properties>
 
     <dependencyManagement>
